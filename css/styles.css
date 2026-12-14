@@ -1,0 +1,227 @@
+
+/* CONFIGURACIO GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #101010;
+    color: #F2F0EB;
+    font-family: Arial, sans-serif;
+}
+
+.contenidor {
+    width: 85%;
+    margin: auto;
+}
+
+.subtitol {
+    color: #D52B3A;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+
+/* CAPCALERA */
+
+header {
+    background-color: #080808;
+    padding: 25px;
+}
+
+.capcalera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #F2F0EB;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+
+/* PORTADA */
+
+.inici {
+    height: 600px;
+    background-image: url("../img/estudio.jpg");
+    background-color: #101010;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.contingut-inici {
+    width: 80%;
+    margin: auto;
+}
+
+.inici h1 {
+    font-size: 60px;
+    margin-bottom: 25px;
+}
+
+.inici p {
+    margin-bottom: 30px;
+}
+
+.boto {
+    display: inline-block;
+    background-color: #D52B3A;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-weight: bold;
+}
+
+.indicador {
+    margin-top: 100px;
+    font-size: 11px;
+    color: #AAAAAA;
+}
+
+
+/* NOSALTRES */
+
+.nosaltres {
+    background-color: #191919;
+    padding: 100px 0;
+    text-align: center;
+}
+
+h2 {
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.text-nosaltres {
+    width: 70%;
+    margin: auto;
+    color: #BBBBBB;
+    line-height: 1.8;
+}
+
+
+/* SERVEIS */
+
+.serveis {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.serveis h2 {
+    margin-bottom: 40px;
+}
+
+.graella-serveis {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.targeta {
+    background-color: #1B1B1B;
+    width: 46%;
+    margin: 2%;
+    border-bottom: 3px solid #D52B3A;
+    text-align: left;
+}
+
+.targeta img {
+    width: 100%;
+    height: 250px;
+}
+
+.contingut-targeta {
+    padding: 25px;
+}
+
+.targeta h3 {
+    color: #D52B3A;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.targeta p {
+    color: #BBBBBB;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+
+/* ESTUDI */
+
+.estudi {
+    background-color: #191919;
+    padding: 100px 0;
+}
+
+.estudi-contenidor {
+    display: flex;
+    align-items: center;
+}
+
+.text-estudi {
+    width: 50%;
+    padding-right: 30px;
+}
+
+.text-estudi p {
+    color: #BBBBBB;
+    line-height: 1.8;
+}
+
+.estudi img {
+    width: 50%;
+    height: 350px;
+}
+
+
+/* CONTACTE */
+
+.contacte {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.contacte p {
+    color: #BBBBBB;
+    margin-bottom: 30px;
+}
+
+
+/* PEU DE PAGINA */
+
+footer {
+    background-color: #080808;
+    padding: 30px;
+}
+
+.peu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.peu p:first-child {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.peu p:last-child {
+    color: #888888;
+    font-size: 11px;
+}
