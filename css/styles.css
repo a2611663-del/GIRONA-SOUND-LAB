@@ -1,5 +1,5 @@
 
-/* CONFIGURACIO GENERAL */
+/* CONFIGURACIÓ GENERAL */
 
 * {
     margin: 0;
@@ -25,7 +25,7 @@ body {
 }
 
 
-/* CAPCALERA */
+/* CAPÇALERA */
 
 header {
     background-color: #080808;
@@ -142,7 +142,7 @@ h2 {
 
 .targeta img {
     width: 100%;
-    height: 250px;
+    height: auto;
 }
 
 .contingut-targeta {
@@ -186,7 +186,7 @@ h2 {
 
 .estudi img {
     width: 50%;
-    height: 350px;
+    height: 50%;
 }
 
 
